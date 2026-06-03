@@ -1,0 +1,43 @@
+import React from 'react';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import DashboardPreview from './components/DashboardPreview';
+import ProblemSolution from './components/ProblemSolution';
+import Features from './components/Features';
+import Workflow from './components/Workflow';
+import Comparison from './components/Comparison';
+import ImpactAndUseCases from './components/ImpactAndUseCases';
+import Testimonials from './components/Testimonials';
+import Pricing from './components/Pricing';
+import Footer from './components/Footer';
+
+function App() {
+  return (
+    <div className="min-h-screen">
+      <Navbar />
+      
+      <main>
+        <Hero />
+        <DashboardPreview />
+        <ProblemSolution />
+        
+        {/* Subtle separator */}
+        <div className="max-w-7xl mx-auto h-px bg-gradient-to-r from-transparent via-white/10 to-transparent my-12"></div>
+        
+        <Features />
+        
+        <div className="max-w-7xl mx-auto h-px bg-gradient-to-r from-transparent via-white/10 to-transparent my-12"></div>
+        
+        <Workflow />
+        <Comparison />
+        <ImpactAndUseCases />
+        <Testimonials />
+        <Pricing />
+      </main>
+
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
