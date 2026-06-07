@@ -5,6 +5,7 @@ const Footer = () => {
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState('idle'); // 'idle' | 'submitting' | 'success'
   const [position, setPosition] = useState(0);
+  const [error, setError] = useState('');
 
   useEffect(() => {
     const savedEmail = localStorage.getItem('phazeit_waitlist_email');
@@ -16,20 +17,52 @@ const Footer = () => {
     }
   }, []);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!email) return;
 
     setStatus('submitting');
+    setError('');
 
-    // Simulate network request
-    setTimeout(() => {
-      const randomPosition = Math.floor(Math.random() * 1200) + 342;
-      localStorage.setItem('phazeit_waitlist_email', email);
-      localStorage.setItem('phazeit_waitlist_position', randomPosition.toString());
-      setPosition(randomPosition);
-      setStatus('success');
-    }, 1200);
+    const formId = import.meta.env.VITE_FORMSPREE_FORM_ID;
+
+    if (formId && formId.trim() !== '') {
+      try {
+        const response = await fetch(`https://formspree.io/f/${formId}`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({ email: email })
+        });
+
+        if (response.ok) {
+          const randomPosition = Math.floor(Math.random() * 1200) + 342;
+          localStorage.setItem('phazeit_waitlist_email', email);
+          localStorage.setItem('phazeit_waitlist_position', randomPosition.toString());
+          setPosition(randomPosition);
+          setStatus('success');
+        } else {
+          const data = await response.json();
+          setError(data.error || 'Failed to submit. Please check your Formspree ID.');
+          setStatus('idle');
+        }
+      } catch (err) {
+        setError('Network error. Please check your connection.');
+        setStatus('idle');
+      }
+    } else {
+      // Fallback/Demo mode when Formspree ID is not configured
+      setTimeout(() => {
+        const randomPosition = Math.floor(Math.random() * 1200) + 342;
+        localStorage.setItem('phazeit_waitlist_email', email);
+        localStorage.setItem('phazeit_waitlist_position', randomPosition.toString());
+        setPosition(randomPosition);
+        setStatus('success');
+        console.warn('Formspree Form ID is not configured in .env. Simulating submission.');
+      }, 1200);
+    }
   };
 
   const handleReset = () => {
@@ -37,6 +70,7 @@ const Footer = () => {
     localStorage.removeItem('phazeit_waitlist_position');
     setEmail('');
     setStatus('idle');
+    setError('');
   };
 
   return (
@@ -94,32 +128,39 @@ const Footer = () => {
             </div>
           </div>
         ) : (
-          <form className="flex flex-col sm:flex-row max-w-md mx-auto gap-2.5" onSubmit={handleSubmit}>
-            <input
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              placeholder="you@college.edu"
-              className="flex-1 bg-white/[0.03] border border-white/[0.08] rounded-xl px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:outline-none focus:border-purple-500/50 focus:ring-1 focus:ring-purple-500/30 transition-all font-sans"
-              required
-              disabled={status === 'submitting'}
-            />
-            <button
-              type="submit"
-              disabled={status === 'submitting'}
-              className="bg-purple-600 hover:bg-purple-500 active:scale-[0.98] text-white px-6 py-3 rounded-xl text-sm font-medium transition-all duration-200 shadow-lg shadow-purple-900/30 flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer disabled:opacity-70 disabled:pointer-events-none"
-            >
-              {status === 'submitting' ? (
-                <>
-                  Joining... <Loader2 size={15} className="animate-spin" />
-                </>
-              ) : (
-                <>
-                  Join Waitlist <ArrowRight size={15} />
-                </>
-              )}
-            </button>
-          </form>
+          <div className="max-w-md mx-auto">
+            <form className="flex flex-col sm:flex-row gap-2.5" onSubmit={handleSubmit}>
+              <input
+                type="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="you@college.edu"
+                className="flex-1 bg-white/[0.03] border border-white/[0.08] rounded-xl px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:outline-none focus:border-purple-500/50 focus:ring-1 focus:ring-purple-500/30 transition-all font-sans"
+                required
+                disabled={status === 'submitting'}
+              />
+              <button
+                type="submit"
+                disabled={status === 'submitting'}
+                className="bg-purple-600 hover:bg-purple-500 active:scale-[0.98] text-white px-6 py-3 rounded-xl text-sm font-medium transition-all duration-200 shadow-lg shadow-purple-900/30 flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer disabled:opacity-70 disabled:pointer-events-none"
+              >
+                {status === 'submitting' ? (
+                  <>
+                    Joining... <Loader2 size={15} className="animate-spin" />
+                  </>
+                ) : (
+                  <>
+                    Join Waitlist <ArrowRight size={15} />
+                  </>
+                )}
+              </button>
+            </form>
+            {error && (
+              <p className="text-red-400 text-xs mt-2.5 font-sans text-center animate-in fade-in slide-in-from-top-1 duration-200">
+                {error}
+              </p>
+            )}
+          </div>
         )}
 
         <div className="flex flex-wrap justify-center gap-5 mt-6 text-[11px] text-gray-600 font-mono tracking-wide">
