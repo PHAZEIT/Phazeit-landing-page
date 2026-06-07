@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, Check, Loader2, Share2 } from 'lucide-react';
+import { supabase } from '../lib/supabaseClient';
 
 const Footer = () => {
   const [email, setEmail] = useState('');
@@ -24,43 +25,56 @@ const Footer = () => {
     setStatus('submitting');
     setError('');
 
-    const formId = import.meta.env.VITE_FORMSPREE_FORM_ID;
-
-    if (formId && formId.trim() !== '') {
+    if (supabase) {
       try {
-        const response = await fetch(`https://formspree.io/f/${formId}`, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify({ email: email })
-        });
+        // Insert email into 'waitlist' table and return the inserted row to get the actual ID/position
+        const { data, error: dbError } = await supabase
+          .from('waitlist')
+          .insert([{ email: email }])
+          .select();
 
-        if (response.ok) {
-          const randomPosition = Math.floor(Math.random() * 1200) + 342;
+        if (dbError) {
+          // Check for unique constraint violation (email already exists in waitlist)
+          if (dbError.code === '23505') {
+            setError('This email is already registered on the waitlist!');
+          } else {
+            setError(dbError.message || 'Database insert failed.');
+          }
+          setStatus('idle');
+          return;
+        }
+
+        if (data && data.length > 0) {
+          const waitlistId = data[0].id; // The auto-incremented database ID
           localStorage.setItem('phazeit_waitlist_email', email);
-          localStorage.setItem('phazeit_waitlist_position', randomPosition.toString());
-          setPosition(randomPosition);
+          localStorage.setItem('phazeit_waitlist_position', waitlistId.toString());
+          setPosition(waitlistId);
           setStatus('success');
         } else {
-          const data = await response.json();
-          setError(data.error || 'Failed to submit. Please check your Formspree ID.');
-          setStatus('idle');
+          // If insert succeeded but no select data returned, get count to estimate
+          const { count } = await supabase
+            .from('waitlist')
+            .select('*', { count: 'exact', head: true });
+          
+          const waitlistId = count || (Math.floor(Math.random() * 1200) + 342);
+          localStorage.setItem('phazeit_waitlist_email', email);
+          localStorage.setItem('phazeit_waitlist_position', waitlistId.toString());
+          setPosition(waitlistId);
+          setStatus('success');
         }
       } catch (err) {
-        setError('Network error. Please check your connection.');
+        setError('Connection to database failed. Please try again.');
         setStatus('idle');
       }
     } else {
-      // Fallback/Demo mode when Formspree ID is not configured
+      // Fallback/Demo mode when Supabase is not configured
       setTimeout(() => {
         const randomPosition = Math.floor(Math.random() * 1200) + 342;
         localStorage.setItem('phazeit_waitlist_email', email);
         localStorage.setItem('phazeit_waitlist_position', randomPosition.toString());
         setPosition(randomPosition);
         setStatus('success');
-        console.warn('Formspree Form ID is not configured in .env. Simulating submission.');
+        console.warn('Supabase credentials are not configured in .env. Simulating submission.');
       }, 1200);
     }
   };
