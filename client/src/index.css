@@ -10,7 +10,7 @@
 
 @layer base {
   html, body {
-    @apply bg-black text-gray-200 font-sans antialiased;
+    @apply bg-black text-gray-200 font-sans antialiased select-none;
     min-height: 100vh;
     overflow-x: hidden;
   }
