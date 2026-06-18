@@ -62,7 +62,7 @@ const Testimonials = () => {
             </p>
             <div className="border-t border-white/[0.06] pt-4">
               <div className="text-white text-sm font-medium">{t.author}</div>
-              <div className="text-[11px] text-gray-600 font-mono mt-1 flex flex-wrap gap-1 tracking-wide">
+              <div className="text-xs text-gray-600 font-mono mt-1 flex flex-wrap gap-1 tracking-wide">
                 <span>{t.role}</span>
                 {t.org && (
                   <>

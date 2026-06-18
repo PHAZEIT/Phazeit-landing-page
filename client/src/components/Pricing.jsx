@@ -82,7 +82,7 @@ const Pricing = () => {
             {/* Featured badge */}
             {plan.featured && (
               <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap">
-                <span className="bg-purple-600 text-white text-[10px] font-mono px-4 py-1 rounded-full uppercase tracking-[0.15em] shadow-lg shadow-purple-900/50">
+                <span className="bg-purple-600 text-white text-xs font-mono px-4 py-1 rounded-full uppercase tracking-[0.15em] shadow-lg shadow-purple-900/50">
                   Most Requested
                 </span>
               </div>
@@ -99,7 +99,7 @@ const Pricing = () => {
                   <span className="text-gray-500 text-sm font-sans">{plan.priceNote}</span>
                 )}
               </div>
-              <span className={`inline-flex items-center px-3 py-1 rounded-full border text-[11px] font-mono ${plan.badgeStyle}`}>
+              <span className={`inline-flex items-center px-3 py-1 rounded-full border text-xs font-mono ${plan.badgeStyle}`}>
                 {plan.badge}
               </span>
             </div>

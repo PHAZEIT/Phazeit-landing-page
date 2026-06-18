@@ -30,13 +30,13 @@ const ImpactAndUseCases = () => {
           {stats.map((s, i) => (
             <div key={i} className="bg-black p-8 group hover:bg-white/[0.02] transition-colors duration-300">
               <div className="flex items-center justify-between mb-6">
-                <span className="text-[11px] font-mono text-gray-600 uppercase tracking-widest">{s.label}</span>
+                <span className="text-xs font-mono text-gray-600 uppercase tracking-widest">{s.label}</span>
                 <span className="text-gray-700 group-hover:text-purple-400 transition-colors">{s.icon}</span>
               </div>
               <div className="text-5xl font-serif font-medium text-white mb-3 tracking-tight group-hover:text-purple-200 transition-colors">
                 {s.value}
               </div>
-              <p className="text-xs text-gray-600 leading-relaxed font-sans">{s.desc}</p>
+              <p className="text-sm text-gray-600 leading-relaxed font-sans">{s.desc}</p>
             </div>
           ))}
         </div>
@@ -77,7 +77,7 @@ const ImpactAndUseCases = () => {
 
             <div className="flex flex-wrap gap-2 relative z-10">
               {["Multi-department workspaces", "Lab-to-capstone tracking", "Outcome-based education ready"].map(t => (
-                <span key={t} className="px-3 py-1.5 bg-white/[0.03] border border-white/[0.07] rounded-full text-[11px] font-mono text-gray-500 hover:text-gray-300 hover:border-white/20 transition-colors cursor-default">
+                <span key={t} className="px-3 py-1.5 bg-white/[0.03] border border-white/[0.07] rounded-full text-xs font-mono text-gray-500 hover:text-gray-300 hover:border-white/20 transition-colors cursor-default">
                   {t}
                 </span>
               ))}

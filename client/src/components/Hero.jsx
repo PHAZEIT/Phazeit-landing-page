@@ -34,7 +34,7 @@ const Hero = () => {
       <div className="relative z-10 max-w-3xl mx-auto">
 
         {/* Badge */}
-        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 font-mono text-[11px] uppercase tracking-[0.2em] mb-6 shadow-[0_0_20px_rgba(168,85,247,0.15)] animate-glow">
+        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 font-mono text-xs uppercase tracking-[0.2em] mb-6 shadow-[0_0_20px_rgba(168,85,247,0.15)] animate-glow">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-purple-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-purple-500"></span>
@@ -71,7 +71,7 @@ const Hero = () => {
           </button> */}
         </div>
 
-        <p className="mt-6 text-[12px] text-gray-300 font-sans tracking-wide">
+        <p className="mt-6 text-xs text-gray-300 font-sans tracking-wide">
           No credit card &nbsp;·&nbsp; No spam &nbsp;·&nbsp; Be first when we launch
         </p>
       </div>

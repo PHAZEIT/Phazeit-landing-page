@@ -30,13 +30,13 @@ const Comparison = () => {
 
           {/* Table header */}
           <div className="grid grid-cols-3 bg-white/[0.03] border-b border-white/[0.07]">
-            <div className="px-4 md:px-6 py-4 text-[11px] font-mono text-gray-600 uppercase tracking-[0.15em]">
+            <div className="px-4 md:px-6 py-4 text-xs font-mono text-gray-600 uppercase tracking-[0.15em]">
               Capability
             </div>
-            <div className="px-4 md:px-6 py-4 text-[11px] font-mono text-gray-600 uppercase tracking-[0.15em] text-center border-l border-white/[0.05]">
+            <div className="px-4 md:px-6 py-4 text-xs font-mono text-gray-600 uppercase tracking-[0.15em] text-center border-l border-white/[0.05]">
               Legacy tools
             </div>
-            <div className="px-4 md:px-6 py-4 text-[11px] font-mono text-purple-400/80 uppercase tracking-[0.15em] text-center border-l border-purple-500/20 bg-purple-500/5">
+            <div className="px-4 md:px-6 py-4 text-xs font-mono text-purple-400/80 uppercase tracking-[0.15em] text-center border-l border-purple-500/20 bg-purple-500/5">
               Phazeit
             </div>
           </div>

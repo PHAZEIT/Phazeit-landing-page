@@ -40,7 +40,7 @@ const ProblemSolution = () => {
           <div className="px-8 pt-8 pb-6 border-b border-white/[0.05]">
             <div className="flex items-center gap-3 mb-1">
               <div className="w-2 h-2 rounded-full bg-gray-600"></div>
-              <span className="text-[11px] font-mono text-gray-600 uppercase tracking-[0.15em]">Today</span>
+              <span className="text-xs font-mono text-gray-600 uppercase tracking-[0.15em]">Today</span>
             </div>
             <h3 className="text-2xl font-serif font-medium text-white tracking-tight">The Problems</h3>
           </div>
@@ -58,8 +58,8 @@ const ProblemSolution = () => {
                   </div>
                 </div>
                 <div>
-                  <h4 className="text-gray-300 text-[13px] font-medium font-sans mb-1 group-hover/item:text-white transition-colors">{p.title}</h4>
-                  <p className="text-[12px] text-gray-600 leading-relaxed">{p.desc}</p>
+                  <h4 className="text-gray-300 text-sm font-medium font-sans mb-1 group-hover/item:text-white transition-colors">{p.title}</h4>
+                  <p className="text-sm text-gray-600 leading-relaxed">{p.desc}</p>
                 </div>
               </div>
             ))}
@@ -78,7 +78,7 @@ const ProblemSolution = () => {
               <div>
                 <div className="flex items-center gap-3 mb-1">
                   <div className="w-2 h-2 rounded-full bg-purple-500 shadow-[0_0_6px_rgba(168,85,247,0.8)]"></div>
-                  <span className="text-[11px] font-mono text-purple-400/60 uppercase tracking-[0.15em]">With Phazeit</span>
+                  <span className="text-xs font-mono text-purple-400/60 uppercase tracking-[0.15em]">With Phazeit</span>
                 </div>
                 <h3 className="text-2xl font-serif font-medium text-white tracking-tight">The Solution</h3>
               </div>
@@ -99,8 +99,8 @@ const ProblemSolution = () => {
                   </div>
                 </div>
                 <div>
-                  <h4 className="text-white text-[13px] font-medium font-sans mb-1">{s.title}</h4>
-                  <p className="text-[12px] text-gray-500 leading-relaxed group-hover/item:text-gray-400 transition-colors">{s.desc}</p>
+                  <h4 className="text-white text-sm font-medium font-sans mb-1">{s.title}</h4>
+                  <p className="text-sm text-gray-500 leading-relaxed group-hover/item:text-gray-400 transition-colors">{s.desc}</p>
                 </div>
               </div>
             ))}

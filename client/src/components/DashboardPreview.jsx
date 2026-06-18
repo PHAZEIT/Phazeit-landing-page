@@ -27,7 +27,7 @@ const DashboardPreview = () => {
           <div className="flex-1 max-w-xl mx-auto">
             <div className="flex items-center gap-2 bg-[#0e0e0e] rounded-lg px-3 py-1.5 border border-white/[0.06]">
               <Lock size={11} className="text-gray-600 shrink-0" />
-              <span className="text-[12px] font-mono text-gray-500 truncate">phazeit.app/dashboard</span>
+              <span className="text-xs font-mono text-gray-500 truncate">phazeit.app/dashboard</span>
             </div>
           </div>
           
@@ -47,18 +47,18 @@ const DashboardPreview = () => {
             
             {/* User section */}
             <div className="flex items-center gap-3 px-3 mb-7">
-              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-purple-600 to-fuchsia-600 flex items-center justify-center text-white text-[10px] font-mono font-bold shadow-lg shadow-purple-900/40">AM</div>
+              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-purple-600 to-fuchsia-600 flex items-center justify-center text-white text-xs font-mono font-bold shadow-lg shadow-purple-900/40">AM</div>
               <div>
-                <div className="text-white text-[13px] font-medium">Aakash M.</div>
-                <div className="text-[10px] text-gray-600 font-mono">Final Year, CSE</div>
+                <div className="text-white text-sm font-medium">Aakash M.</div>
+                <div className="text-xs text-gray-600 font-mono">Final Year, CSE</div>
               </div>
             </div>
 
             {/* Search */}
             <div className="flex items-center gap-2 px-3 py-2 rounded-lg bg-white/[0.03] border border-white/[0.05] mb-5 cursor-pointer hover:bg-white/[0.05] transition-colors">
               <Search size={13} className="text-gray-600" />
-              <span className="text-[11px] text-gray-600 font-sans">Search...</span>
-              <span className="ml-auto text-[9px] text-gray-700 font-mono bg-white/[0.04] px-1.5 py-0.5 rounded border border-white/[0.06]">Ctrl K</span>
+              <span className="text-xs text-gray-600 font-sans">Search...</span>
+              <span className="ml-auto text-xs text-gray-700 font-mono bg-white/[0.04] px-1.5 py-0.5 rounded border border-white/[0.06]">Ctrl K</span>
             </div>
 
             {/* Nav items */}
@@ -77,8 +77,8 @@ const DashboardPreview = () => {
 
             {/* Status */}
             <div className="px-3 pt-4 border-t border-white/[0.04]">
-              <div className="text-[9px] text-gray-700 font-mono uppercase tracking-widest mb-2">Current Phase</div>
-              <div className="text-[11px] text-gray-400 font-sans">Capstone - Phase 3/5</div>
+              <div className="text-xs text-gray-700 font-mono uppercase tracking-widest mb-2">Current Phase</div>
+              <div className="text-xs text-gray-400 font-sans">Capstone - Phase 3/5</div>
               <div className="mt-2 h-1 bg-white/[0.04] rounded-full overflow-hidden">
                 <div className="h-full w-[60%] bg-gradient-to-r from-purple-600 to-fuchsia-500 rounded-full"></div>
               </div>
@@ -92,13 +92,13 @@ const DashboardPreview = () => {
             <div className="flex items-center justify-between mb-6">
               <div>
                 <h2 className="text-white text-base font-medium font-sans">Dashboard</h2>
-                <p className="text-[11px] text-gray-600 font-mono mt-0.5">Last updated 2 minutes ago</p>
+                <p className="text-xs text-gray-600 font-mono mt-0.5">Last updated 2 minutes ago</p>
               </div>
               <div className="flex items-center gap-2">
-                <button className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.06] text-gray-500 text-[11px] font-sans hover:bg-white/[0.07] transition-colors cursor-pointer">
+                <button className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.06] text-gray-500 text-sm font-sans hover:bg-white/[0.07] transition-colors cursor-pointer">
                   <RotateCw size={11} /> Refresh
                 </button>
-                <button className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-purple-600 text-white text-[11px] font-sans hover:bg-purple-500 transition-colors shadow-lg shadow-purple-900/30 cursor-pointer">
+                <button className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-purple-600 text-white text-sm font-sans hover:bg-purple-500 transition-colors shadow-lg shadow-purple-900/30 cursor-pointer">
                   <Plus size={11} /> New Phase
                 </button>
               </div>
@@ -117,16 +117,16 @@ const DashboardPreview = () => {
               {/* Recent Contributions - 3 cols */}
               <div className="md:col-span-3 rounded-xl border border-white/[0.06] bg-white/[0.015] p-4">
                 <div className="flex items-center justify-between mb-4">
-                  <h3 className="text-white text-[13px] font-medium font-sans">Recent Contributions</h3>
-                  <span className="text-[10px] font-mono text-gray-600 bg-white/[0.03] px-2 py-0.5 rounded border border-white/[0.05]">Last 30 days</span>
+                  <h3 className="text-white text-sm font-medium font-sans">Recent Contributions</h3>
+                  <span className="text-xs font-mono text-gray-600 bg-white/[0.03] px-2 py-0.5 rounded border border-white/[0.05]">Last 30 days</span>
                 </div>
 
                 {/* Table header */}
                 <div className="grid grid-cols-12 gap-2 pb-2 border-b border-white/[0.04] mb-2">
-                  <div className="col-span-5 text-[9px] font-mono text-gray-700 uppercase tracking-widest">Project</div>
-                  <div className="col-span-3 text-[9px] font-mono text-gray-700 uppercase tracking-widest">Task</div>
-                  <div className="col-span-2 text-[9px] font-mono text-gray-700 uppercase tracking-widest text-right">Points</div>
-                  <div className="col-span-2 text-[9px] font-mono text-gray-700 uppercase tracking-widest text-right">When</div>
+                  <div className="col-span-5 text-xs font-mono text-gray-700 uppercase tracking-widest">Project</div>
+                  <div className="col-span-3 text-xs font-mono text-gray-700 uppercase tracking-widest">Task</div>
+                  <div className="col-span-2 text-xs font-mono text-gray-700 uppercase tracking-widest text-right">Points</div>
+                  <div className="col-span-2 text-xs font-mono text-gray-700 uppercase tracking-widest text-right">When</div>
                 </div>
 
                 <div className="space-y-0.5">
@@ -142,7 +142,7 @@ const DashboardPreview = () => {
                 
                 {/* Recruiter Interest */}
                 <div className="rounded-xl border border-white/[0.06] bg-white/[0.015] p-4">
-                  <h3 className="text-white text-[13px] font-medium font-sans mb-4">Recruiter Interest</h3>
+                  <h3 className="text-white text-sm font-medium font-sans mb-4">Recruiter Interest</h3>
                   <div className="space-y-3">
                     <InterestRow company="Acme Tech" status="Shortlisted" icon={<Briefcase size={12} />} color="bg-purple-500/20 text-purple-400" />
                     <InterestRow company="ByteForge" status="Viewed profile" icon={<Eye size={12} />} color="bg-white/[0.04] text-gray-500" />
@@ -153,8 +153,8 @@ const DashboardPreview = () => {
                 {/* Velocity Chart */}
                 <div className="rounded-xl border border-white/[0.06] bg-white/[0.015] p-4">
                   <div className="flex items-center justify-between mb-4">
-                    <h3 className="text-white text-[13px] font-medium font-sans">Velocity</h3>
-                    <span className="text-purple-400 text-[11px] font-mono flex items-center gap-0.5"><ArrowUpRight size={11} /> 24%</span>
+                    <h3 className="text-white text-sm font-medium font-sans">Velocity</h3>
+                    <span className="text-purple-400 text-xs font-mono flex items-center gap-0.5"><ArrowUpRight size={11} /> 24%</span>
                   </div>
                   <div className="h-20 flex items-end gap-[3px]">
                     {[3, 5, 4, 6, 8, 7, 10, 9, 6, 11, 14, 12, 16, 15, 20, 18, 22, 25, 28, 24].map((h, i) => (
@@ -171,8 +171,8 @@ const DashboardPreview = () => {
                     ))}
                   </div>
                   <div className="flex justify-between mt-2">
-                    <span className="text-[9px] font-mono text-gray-700">4 weeks ago</span>
-                    <span className="text-[9px] font-mono text-gray-700">Today</span>
+                    <span className="text-xs font-mono text-gray-700">4 weeks ago</span>
+                    <span className="text-xs font-mono text-gray-700">Today</span>
                   </div>
                 </div>
               </div>
@@ -188,9 +188,9 @@ const DashboardPreview = () => {
 const SidebarItem = ({ icon, label, active = false, count }) => (
   <div className={`flex items-center gap-3 px-3 py-2 rounded-lg cursor-pointer transition-colors ${active ? 'bg-white/[0.06] text-white' : 'text-gray-600 hover:text-gray-400 hover:bg-white/[0.03]'}`}>
     {icon}
-    <span className="text-[12px] font-sans flex-1">{label}</span>
+    <span className="text-sm font-sans flex-1">{label}</span>
     {count !== undefined && (
-      <span className={`text-[10px] font-mono px-1.5 py-0.5 rounded ${active ? 'text-purple-400 bg-purple-500/10' : 'text-gray-700 bg-white/[0.03]'}`}>{count}</span>
+      <span className={`text-xs font-mono px-1.5 py-0.5 rounded ${active ? 'text-purple-400 bg-purple-500/10' : 'text-gray-700 bg-white/[0.03]'}`}>{count}</span>
     )}
   </div>
 );
@@ -198,8 +198,8 @@ const SidebarItem = ({ icon, label, active = false, count }) => (
 const MetricCard = ({ label, value, trend, positive }) => (
   <div className="rounded-xl border border-white/[0.06] bg-white/[0.015] p-4 group hover:bg-white/[0.025] transition-colors">
     <div className="flex items-center justify-between mb-3">
-      <span className="text-[10px] font-mono text-gray-600 uppercase tracking-widest">{label}</span>
-      <span className={`text-[10px] font-mono flex items-center gap-0.5 ${positive ? 'text-purple-400' : 'text-gray-500'}`}>
+      <span className="text-xs font-mono text-gray-600 uppercase tracking-widest">{label}</span>
+      <span className={`text-xs font-mono flex items-center gap-0.5 ${positive ? 'text-purple-400' : 'text-gray-500'}`}>
         <TrendingUp size={10} /> {trend}
       </span>
     </div>
@@ -211,28 +211,28 @@ const ContributionRow = ({ project, task, points, time }) => (
   <div className="grid grid-cols-12 gap-2 items-center py-2.5 px-2 rounded-lg hover:bg-white/[0.025] transition-colors cursor-pointer group">
     <div className="col-span-5 flex items-center gap-2.5">
       <div className="w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0 group-hover:shadow-[0_0_6px_rgba(168,85,247,0.8)] transition-shadow"></div>
-      <span className="text-white text-[12px] font-sans truncate">{project}</span>
+      <span className="text-white text-sm font-sans truncate">{project}</span>
     </div>
     <div className="col-span-3">
-      <span className="text-gray-600 text-[11px] font-sans">{task}</span>
+      <span className="text-gray-600 text-xs font-sans">{task}</span>
     </div>
     <div className="col-span-2 text-right">
-      <span className="text-purple-400 text-[11px] font-mono">{points}</span>
+      <span className="text-purple-400 text-xs font-mono">{points}</span>
     </div>
     <div className="col-span-2 text-right">
-      <span className="text-gray-700 text-[11px] font-mono">{time}</span>
+      <span className="text-gray-700 text-xs font-mono">{time}</span>
     </div>
   </div>
 );
 
 const InterestRow = ({ company, status, icon, color }) => (
   <div className="flex items-center gap-3 group">
-    <div className={`w-8 h-8 rounded-lg flex items-center justify-center text-[10px] font-mono font-bold border border-white/[0.06] ${color}`}>
+    <div className={`w-8 h-8 rounded-lg flex items-center justify-center text-xs font-mono font-bold border border-white/[0.06] ${color}`}>
       {company.charAt(0)}
     </div>
     <div className="flex-1 min-w-0">
-      <div className="text-white text-[12px] font-sans font-medium truncate">{company}</div>
-      <div className="flex items-center gap-1 text-[10px] text-gray-600 mt-0.5">
+      <div className="text-white text-sm font-sans font-medium truncate">{company}</div>
+      <div className="flex items-center gap-1 text-xs text-gray-600 mt-0.5">
         {icon}
         <span>{status}</span>
       </div>

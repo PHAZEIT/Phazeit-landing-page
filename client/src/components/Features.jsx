@@ -7,7 +7,7 @@ const Features = () => {
 
       {/* Header */}
       <div className="text-center mb-20 relative z-10">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.03] border border-white/[0.07] text-gray-500 text-[11px] font-mono uppercase tracking-[0.15em] mb-8">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.03] border border-white/[0.07] text-gray-500 text-xs font-mono uppercase tracking-[0.15em] mb-8">
           <Zap size={11} className="text-purple-400" />
           Platform Capabilities
         </div>
@@ -39,7 +39,7 @@ const Features = () => {
               </div>
               <div>
                 <h3 className="text-lg font-sans font-medium text-white">For Students</h3>
-                <p className="text-[11px] text-gray-600 font-mono uppercase tracking-widest mt-0.5">Build. Ship. Get hired.</p>
+                <p className="text-xs text-gray-600 font-mono uppercase tracking-widest mt-0.5">Build. Ship. Get hired.</p>
               </div>
             </div>
           </div>
@@ -71,7 +71,7 @@ const Features = () => {
               </div>
               <div>
                 <h3 className="text-lg font-sans font-medium text-white">For Faculty</h3>
-                <p className="text-[11px] text-gray-600 font-mono uppercase tracking-widest mt-0.5">Evaluate fairly.</p>
+                <p className="text-xs text-gray-600 font-mono uppercase tracking-widest mt-0.5">Evaluate fairly.</p>
               </div>
             </div>
           </div>
@@ -104,7 +104,7 @@ const Features = () => {
                 </div>
                 <div>
                   <h3 className="text-lg font-sans font-medium text-white">For Recruiters</h3>
-                  <p className="text-[11px] text-gray-600 font-mono uppercase tracking-widest mt-0.5">Hire from real work.</p>
+                  <p className="text-xs text-gray-600 font-mono uppercase tracking-widest mt-0.5">Hire from real work.</p>
                 </div>
               </div>
 
@@ -146,7 +146,7 @@ const Features = () => {
         </div>
 
         {/* ─── Bottom trust bar ─── */}
-        <div className="md:col-span-12 flex flex-wrap items-center justify-center gap-x-10 gap-y-4 py-6 text-[11px] font-mono text-gray-700 uppercase tracking-[0.15em]">
+        <div className="md:col-span-12 flex flex-wrap items-center justify-center gap-x-10 gap-y-4 py-6 text-xs font-mono text-gray-700 uppercase tracking-[0.15em]">
           <span className="flex items-center gap-2"><Shield size={12} className="text-gray-600" /> End-to-end encrypted</span>
           <span className="flex items-center gap-2"><Zap size={12} className="text-gray-600" /> Real-time sync</span>
           <span className="flex items-center gap-2"><Globe size={12} className="text-gray-600" /> Works on any device</span>
@@ -165,20 +165,20 @@ const FeatureItem = ({ icon, title, desc }) => (
       <div className="text-purple-400/70 group-hover/item:text-purple-400 transition-colors">
         {icon}
       </div>
-      <span className="text-gray-200 font-medium text-[13px] font-sans">{title}</span>
+      <span className="text-gray-200 font-medium text-sm font-sans">{title}</span>
     </div>
-    <p className="text-[11px] text-gray-600 leading-relaxed pl-[27px]">{desc}</p>
+    <p className="text-sm text-gray-600 leading-relaxed pl-[27px]">{desc}</p>
   </div>
 );
 
 const RecruiterCard = ({ icon, title, desc, stat, statLabel }) => (
   <div className="bg-white/[0.02] rounded-xl border border-white/[0.05] p-5 flex flex-col hover:bg-white/[0.04] hover:border-white/[0.1] transition-all duration-300 group/card">
     <div className="text-purple-400/60 mb-4 group-hover/card:text-purple-400 transition-colors">{icon}</div>
-    <h4 className="text-white text-[13px] font-medium font-sans mb-2">{title}</h4>
-    <p className="text-[11px] text-gray-600 leading-relaxed flex-1 mb-5">{desc}</p>
+    <h4 className="text-white text-sm font-medium font-sans mb-2">{title}</h4>
+    <p className="text-sm text-gray-600 leading-relaxed flex-1 mb-5">{desc}</p>
     <div className="border-t border-white/[0.05] pt-4 mt-auto">
       <div className="text-xl font-serif font-medium text-white tracking-tight">{stat}</div>
-      <div className="text-[9px] font-mono text-gray-700 uppercase tracking-widest mt-0.5">{statLabel}</div>
+      <div className="text-xs font-mono text-gray-700 uppercase tracking-widest mt-0.5">{statLabel}</div>
     </div>
   </div>
 );

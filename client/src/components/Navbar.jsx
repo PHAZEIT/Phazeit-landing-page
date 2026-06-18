@@ -22,7 +22,7 @@ const Navbar = () => {
         </a>
 
         {/* Nav links */}
-        <div className="hidden md:flex items-center gap-7 text-[13px] font-sans text-gray-500">
+        <div className="hidden md:flex items-center gap-7 text-sm font-sans text-gray-500">
           {['Features', 'Why Us', 'How it works', 'About'].map((item) => (
             <a
               key={item}
@@ -43,7 +43,7 @@ const Navbar = () => {
             href="https://docs.google.com/forms/d/e/1FAIpQLScptysKIsyNVYpdWUc88E_l9yFVahO4GuITx2defaJscXC11w/viewform"
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-block bg-purple-600 hover:bg-purple-500 active:scale-95 text-white text-[13px] font-sans px-5 py-2 rounded-full font-medium transition-all duration-200 shadow-lg shadow-purple-900/30 cursor-pointer"
+            className="hidden sm:inline-block bg-purple-600 hover:bg-purple-500 active:scale-95 text-white text-sm font-sans px-5 py-2 rounded-full font-medium transition-all duration-200 shadow-lg shadow-purple-900/30 cursor-pointer"
           >
             Join Waitlist
           </a>
@@ -82,7 +82,7 @@ const Navbar = () => {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setIsOpen(false)}
-              className="w-full text-center bg-purple-600 hover:bg-purple-500 active:scale-95 text-white text-[13px] font-sans px-5 py-2.5 rounded-full font-medium transition-all duration-200 shadow-lg shadow-purple-900/30 cursor-pointer block"
+              className="w-full text-center bg-purple-600 hover:bg-purple-500 active:scale-95 text-white text-sm font-sans px-5 py-2.5 rounded-full font-medium transition-all duration-200 shadow-lg shadow-purple-900/30 cursor-pointer block"
             >
               Join Waitlist
             </a>

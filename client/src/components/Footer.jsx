@@ -28,7 +28,7 @@ const Footer = () => {
 
       {/* CTA Section */}
       <div className="max-w-2xl mx-auto px-6 mb-28 text-center relative z-10">
-        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 font-mono text-[11px] uppercase tracking-[0.2em] mb-8 shadow-[0_0_20px_rgba(168,85,247,0.15)] animate-glow">
+        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 font-mono text-xs uppercase tracking-[0.2em] mb-8 shadow-[0_0_20px_rgba(168,85,247,0.15)] animate-glow">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-purple-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-purple-500"></span>
@@ -54,7 +54,7 @@ const Footer = () => {
           </a>
         </div>
 
-        <div className="flex flex-wrap justify-center gap-5 mt-6 text-[11px] text-gray-600 font-mono tracking-wide">
+        <div className="flex flex-wrap justify-center gap-5 mt-6 text-xs text-gray-600 font-mono tracking-wide">
           <span>No credit card</span>
           <span className="text-white/10">·</span>
           <span>No spam</span>
@@ -73,7 +73,7 @@ const Footer = () => {
               <img src="/Phazeit_logo.png" alt="Phazeit Logo" className="w-8 h-8 object-contain transition-transform group-hover:scale-105" />
               <img src="/PHAZEIT.png" alt="Phazeit" className="h-[12px] object-contain opacity-90 transition-opacity group-hover:opacity-100" />
             </a>
-            <p className="text-[14px] text-gray-600 font-sans leading-relaxed max-w-[200px]">
+            <p className="text-sm text-gray-600 font-sans leading-relaxed max-w-[200px]">
               The placement driven project management platform built for colleges.
             </p>
           </div>
@@ -95,7 +95,7 @@ const Footer = () => {
             ]},
           ].map((col) => (
             <div key={col.title}>
-              <h4 className="text-[11px] font-mono text-gray-600 uppercase tracking-[0.15em] mb-5">{col.title}</h4>
+              <h4 className="text-xs font-mono text-gray-600 uppercase tracking-[0.15em] mb-5">{col.title}</h4>
               <ul className="space-y-3">
                 {col.links.map((link) => (
                   <li key={link.text}>
@@ -115,7 +115,7 @@ const Footer = () => {
           ))}
         </div>
 
-        <div className="flex flex-col md:flex-row items-center justify-between gap-3 text-[12px] font-sans text-gray-700">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-3 text-xs font-sans text-gray-700">
           <p>© {new Date().getFullYear()} Phazeit</p>
           <p>Built for colleges, faculty & students.</p>
         </div>
