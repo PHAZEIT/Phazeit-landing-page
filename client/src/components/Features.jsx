@@ -32,7 +32,7 @@ const Features = () => {
           <div className="absolute -top-20 -right-20 w-[300px] h-[300px] bg-purple-600/0 group-hover:bg-purple-600/[0.06] rounded-full blur-[80px] transition-colors duration-700 pointer-events-none"></div>
 
           {/* Label */}
-          <div className="flex items-center justify-between mb-8 relative z-10">
+          <div className="flex items-center mb-8 relative z-10">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center">
                 <User size={18} className="text-purple-400" />
@@ -42,7 +42,6 @@ const Features = () => {
                 <p className="text-[11px] text-gray-600 font-mono uppercase tracking-widest mt-0.5">Build. Ship. Get hired.</p>
               </div>
             </div>
-            <ArrowRight size={16} className="text-gray-700 group-hover:text-purple-400 group-hover:translate-x-1 transition-all" />
           </div>
 
           {/* Description */}
@@ -65,7 +64,7 @@ const Features = () => {
           <div className="absolute -bottom-20 -left-20 w-[250px] h-[250px] bg-fuchsia-600/0 group-hover:bg-fuchsia-600/[0.05] rounded-full blur-[80px] transition-colors duration-700 pointer-events-none"></div>
 
           {/* Label */}
-          <div className="flex items-center justify-between mb-8 relative z-10">
+          <div className="flex items-center mb-8 relative z-10">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-fuchsia-500/10 border border-fuchsia-500/20 flex items-center justify-center">
                 <GraduationCap size={18} className="text-fuchsia-400" />
@@ -75,7 +74,6 @@ const Features = () => {
                 <p className="text-[11px] text-gray-600 font-mono uppercase tracking-widest mt-0.5">Evaluate fairly.</p>
               </div>
             </div>
-            <ArrowRight size={16} className="text-gray-700 group-hover:text-fuchsia-400 group-hover:translate-x-1 transition-all" />
           </div>
 
           {/* Description */}
@@ -114,9 +112,7 @@ const Features = () => {
                 Skip the resume screening. Discover candidates by verified skills, faculty-endorsed contributions, and real project depth.
               </p>
 
-              <button className="inline-flex items-center gap-2 text-purple-400 text-sm font-sans hover:text-purple-300 transition-colors group/btn cursor-pointer">
-                Learn more <ArrowRight size={14} className="group-hover/btn:translate-x-1 transition-transform" />
-              </button>
+
             </div>
 
             {/* Right feature cards */}

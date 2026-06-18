@@ -11,6 +11,7 @@ import ImpactAndUseCases from './components/ImpactAndUseCases';
 import Testimonials from './components/Testimonials';
 import Pricing from './components/Pricing';
 import Footer from './components/Footer';
+import About from './components/About';
 
 function App() {
   return (
@@ -19,7 +20,7 @@ function App() {
       
       <main>
         <Hero />
-        <DashboardPreview />
+        {/* <DashboardPreview /> */}
         <ProblemSolution />
         
         {/* Subtle separator */}
@@ -31,9 +32,13 @@ function App() {
         
         <Workflow />
         <Comparison />
-        <ImpactAndUseCases />
-        <Testimonials />
-        <Pricing />
+        
+        <div className="max-w-7xl mx-auto h-px bg-gradient-to-r from-transparent via-white/10 to-transparent my-12"></div>
+        <About />
+        
+        {/* <ImpactAndUseCases /> */}
+        {/* <Testimonials /> */}
+        {/* <Pricing /> */}
       </main>
 
       <Footer />

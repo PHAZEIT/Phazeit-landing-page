@@ -34,9 +34,12 @@ const Hero = () => {
       <div className="relative z-10 max-w-3xl mx-auto">
 
         {/* Badge */}
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-gray-400 font-mono text-[11px] uppercase tracking-[0.15em] mb-5">
-          <span className="w-1.5 h-1.5 rounded-full bg-purple-500 animate-pulse"></span>
-          Pre-Launch · Early Access Open
+        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 font-mono text-[11px] uppercase tracking-[0.2em] mb-6 shadow-[0_0_20px_rgba(168,85,247,0.15)] animate-glow">
+          <span className="relative flex h-2 w-2">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-purple-400 opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-purple-500"></span>
+          </span>
+          Coming Soon 2026
         </div>
 
         {/* Headline */}
@@ -54,10 +57,15 @@ const Hero = () => {
 
         {/* CTAs */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-          <button onClick={() => document.getElementById('waitlist')?.scrollIntoView({ behavior: 'smooth' })} className="w-full sm:w-auto bg-purple-600 hover:bg-purple-500 active:scale-[0.98] text-white px-7 py-3.5 rounded-full text-sm font-medium transition-all duration-200 shadow-lg shadow-purple-900/40 hover:shadow-purple-900/60 flex items-center justify-center gap-2 group cursor-pointer">
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLScptysKIsyNVYpdWUc88E_l9yFVahO4GuITx2defaJscXC11w/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto bg-purple-600 hover:bg-purple-500 active:scale-[0.98] text-white px-7 py-3.5 rounded-full text-sm font-medium transition-all duration-200 shadow-lg shadow-purple-900/40 hover:shadow-purple-900/60 flex items-center justify-center gap-2 group cursor-pointer"
+          >
             Join Waitlist
             <ArrowRight size={16} className="group-hover:translate-x-0.5 transition-transform" />
-          </button>
+          </a>
           {/* <button className="w-full sm:w-auto bg-white/[0.04] hover:bg-white/[0.08] active:scale-[0.98] text-white border border-white/[0.08] px-7 py-3.5 rounded-full text-sm font-medium transition-all duration-200">
             Request Demo
           </button> */}

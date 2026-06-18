@@ -9,9 +9,10 @@
 }
 
 @layer base {
-  body {
+  html, body {
     @apply bg-black text-gray-200 font-sans antialiased;
     min-height: 100vh;
+    overflow-x: hidden;
   }
 }
 

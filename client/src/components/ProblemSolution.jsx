@@ -17,7 +17,7 @@ const solutions = [
 
 const ProblemSolution = () => {
   return (
-    <section id="the-gap" className="py-24 relative px-6 max-w-7xl mx-auto">
+    <section id="why-us" className="py-24 relative px-6 max-w-7xl mx-auto">
       <div className="text-center mb-20 relative z-10">
         <h2 className="text-4xl md:text-6xl font-serif font-medium text-white mb-6 tracking-tight">
           The way colleges evaluate work is <br className="hidden md:block" />
@@ -82,9 +82,7 @@ const ProblemSolution = () => {
                 </div>
                 <h3 className="text-2xl font-serif font-medium text-white tracking-tight">The Solution</h3>
               </div>
-              <button className="flex items-center gap-1.5 text-purple-400 text-[11px] font-sans hover:text-purple-300 transition-colors group/btn cursor-pointer">
-                Learn more <ArrowRight size={12} className="group-hover/btn:translate-x-0.5 transition-transform" />
-              </button>
+
             </div>
           </div>
 

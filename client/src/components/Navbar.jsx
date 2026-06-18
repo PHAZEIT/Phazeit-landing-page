@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react';
+import { Menu, X } from 'lucide-react';
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -21,7 +23,7 @@ const Navbar = () => {
 
         {/* Nav links */}
         <div className="hidden md:flex items-center gap-7 text-[13px] font-sans text-gray-500">
-          {['Features', 'How it works', 'Use cases', 'Pricing'].map((item) => (
+          {['Features', 'Why Us', 'How it works', 'About'].map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase().replace(/\s+/g, '-')}`}
@@ -37,9 +39,54 @@ const Navbar = () => {
           {/* <button className="hidden sm:block text-gray-400 hover:text-white text-[13px] font-sans transition-colors px-3 py-1.5">
             Request Demo
           </button> */}
-          <button onClick={() => document.getElementById('waitlist')?.scrollIntoView({ behavior: 'smooth' })} className="bg-purple-600 hover:bg-purple-500 active:scale-95 text-white text-[13px] font-sans px-5 py-2 rounded-full font-medium transition-all duration-200 shadow-lg shadow-purple-900/30 cursor-pointer">
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLScptysKIsyNVYpdWUc88E_l9yFVahO4GuITx2defaJscXC11w/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden sm:inline-block bg-purple-600 hover:bg-purple-500 active:scale-95 text-white text-[13px] font-sans px-5 py-2 rounded-full font-medium transition-all duration-200 shadow-lg shadow-purple-900/30 cursor-pointer"
+          >
             Join Waitlist
+          </a>
+
+          {/* Mobile Menu Toggle */}
+          <button
+            onClick={() => setIsOpen(!isOpen)}
+            className="md:hidden text-gray-400 hover:text-white transition-colors cursor-pointer p-1"
+            aria-label="Toggle menu"
+          >
+            {isOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
+        </div>
+      </div>
+
+      {/* Mobile nav drawer */}
+      <div
+        className={`md:hidden fixed top-18 left-0 w-full bg-black/95 backdrop-blur-2xl border-b border-white/[0.06] transition-all duration-300 ease-in-out ${
+          isOpen ? 'opacity-100 translate-y-0 visible' : 'opacity-0 -translate-y-4 invisible pointer-events-none'
+        }`}
+      >
+        <div className="px-6 py-6 flex flex-col gap-5 text-sm font-sans text-gray-400">
+          {['Features', 'Why Us', 'How it works', 'About'].map((item) => (
+            <a
+              key={item}
+              href={`#${item.toLowerCase().replace(/\s+/g, '-')}`}
+              onClick={() => setIsOpen(false)}
+              className="hover:text-white transition-colors duration-200 py-1"
+            >
+              {item}
+            </a>
+          ))}
+          <div className="pt-2 border-t border-white/[0.06]">
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLScptysKIsyNVYpdWUc88E_l9yFVahO4GuITx2defaJscXC11w/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setIsOpen(false)}
+              className="w-full text-center bg-purple-600 hover:bg-purple-500 active:scale-95 text-white text-[13px] font-sans px-5 py-2.5 rounded-full font-medium transition-all duration-200 shadow-lg shadow-purple-900/30 cursor-pointer block"
+            >
+              Join Waitlist
+            </a>
+          </div>
         </div>
       </div>
     </nav>
