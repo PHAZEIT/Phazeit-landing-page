@@ -69,7 +69,7 @@ const Footer = () => {
 
           {/* Logo */}
           <div className="col-span-2 md:col-span-1">
-            <a href="#" className="flex items-center gap-3 group mb-4">
+            <a href="#top" aria-label="Phazeit Home" className="flex items-center gap-3 group mb-4">
               <img src="/Phazeit_logo.png" alt="Phazeit Logo" className="w-8 h-8 object-contain transition-transform group-hover:scale-105" />
               <img src="/PHAZEIT.png" alt="Phazeit" className="h-[12px] object-contain opacity-90 transition-opacity group-hover:opacity-100" />
             </a>
@@ -84,14 +84,16 @@ const Footer = () => {
               { href: "#features", text: "Features" },
               { href: "#why-us", text: "Why Us" },
               { href: "#how-it-works", text: "How it works" },
-              { href: "#about", text: "About" },
+              { href: "#comparison", text: "Comparison" },
+              { href: "#faq", text: "FAQ" },
             ]},
-            { title: "Company", links: [
-              { href: "#about", text: "About" },
+            { title: "Resources", links: [
+              { href: "#about", text: "About Phazeit" },
+              { href: "/sitemap.xml", text: "Sitemap" },
             ]},
             { title: "Connect", links: [
-              { href: "mailto:phazeit.official@gmail.com", text: "phazeit.official@gmail.com", icon: <Mail size={14} /> },
-              { href: "https://www.linkedin.com/company/phazeit-bb75a33bb/", text: "PhazeIt", icon: <LinkedinIcon className="w-3.5 h-3.5" /> },
+              { href: "mailto:phazeit.official@gmail.com", text: "phazeit.official@gmail.com", ariaLabel: "Email Phazeit", icon: <Mail size={14} aria-hidden="true" /> },
+              { href: "https://www.linkedin.com/company/phazeit-bb75a33bb/", text: "PhazeIt", ariaLabel: "Phazeit on LinkedIn", icon: <LinkedinIcon aria-hidden="true" className="w-3.5 h-3.5" /> },
             ]},
           ].map((col) => (
             <div key={col.title}>
@@ -101,6 +103,7 @@ const Footer = () => {
                   <li key={link.text}>
                     <a
                       href={link.href}
+                      aria-label={link.ariaLabel}
                       target={link.href.startsWith('http') ? '_blank' : undefined}
                       rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                       className="text-gray-500 hover:text-white text-sm font-sans transition-colors duration-200 inline-flex items-center gap-1.5"

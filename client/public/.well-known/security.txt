@@ -1,0 +1,4 @@
+Contact: mailto:phazeit.official@gmail.com
+Preferred-Languages: en
+Canonical: https://phazeit.com/.well-known/security.txt
+Expires: 2027-12-19T00:00:00.000Z

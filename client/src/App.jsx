@@ -12,6 +12,7 @@ import Testimonials from './components/Testimonials';
 import Pricing from './components/Pricing';
 import Footer from './components/Footer';
 import About from './components/About';
+import FAQ from './components/FAQ';
 
 function App() {
   return (
@@ -35,6 +36,9 @@ function App() {
         
         <div className="max-w-7xl mx-auto h-px bg-gradient-to-r from-transparent via-white/10 to-transparent my-12"></div>
         <About />
+
+        <div className="max-w-7xl mx-auto h-px bg-gradient-to-r from-transparent via-white/10 to-transparent my-12"></div>
+        <FAQ />
         
         {/* <ImpactAndUseCases /> */}
         {/* <Testimonials /> */}
