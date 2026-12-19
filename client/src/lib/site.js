@@ -12,7 +12,7 @@ export const SITE_URL = 'https://phazeit.com';
 export const SITE_NAME = 'Phazeit';
 export const TAGLINE = 'Track. Contribute. Get Recognized.';
 export const DEFAULT_TITLE =
-  'Phazeit — College Project Management & Contribution Tracking Platform';
+  'Phazeit - College Project Management & Contribution Tracking Platform';
 export const DEFAULT_DESCRIPTION =
   'Phazeit is the placement-driven project management and contribution-tracking platform built for colleges. Track every student contribution, run fair continuous faculty evaluations, and help recruiters discover verified engineering talent.';
 

@@ -1,4 +1,4 @@
-# Phazeit — Complete Reference (llms-full.txt)
+# Phazeit - Complete Reference (llms-full.txt)
 
 > Track. Contribute. Get Recognized.
 
@@ -24,24 +24,24 @@ Traditional academic project evaluation is broken across four recurring gaps:
 1. **Centralized project hub:** Phases, files, milestones, and team members live in one source of truth.
 2. **Per-person contribution log:** Every commit, task, review, and update is tied to the right student automatically.
 3. **Continuous evaluation:** Faculty review work across the full timeline instead of just demo day.
-4. **Native placement integration:** Verified profiles flow straight to recruiters—no manual exports or static PDFs.
+4. **Native placement integration:** Verified profiles flow straight to recruiters-no manual exports or static PDFs.
 
 ## 3. Platform Capabilities by Role
 
-### For Students — Build. Ship. Get hired.
+### For Students - Build. Ship. Get hired.
 Every line of code, design decision, and review is captured and tied to a student's profile, creating a verified portfolio stronger than a traditional resume.
 - **Phase-based projects:** Structured milestones with clear deliverables.
 - **Contribution timeline:** Every commit, task, and review logged.
 - **Skill-graph profile:** Auto-generated from real shipped work.
 - **Recruiter discovery:** Opt in to be discovered by hiring teams.
 
-### For Faculty — Evaluate fairly.
+### For Faculty - Evaluate fairly.
 Stop grading from memory. See exact individual contributions, review at every phase, and generate fair assessments backed by data.
 - **Continuous review:** Evaluate across the full project timeline.
 - **Per-student rubrics:** Individual scoring instead of opaque group grades.
 - **Class analytics:** Effort distribution and student engagement insights.
 
-### For Recruiters — Hire from real work.
+### For Recruiters - Hire from real work.
 Skip resume screening. Discover candidates by verified skills, faculty-endorsed contributions, and real project depth.
 - **Skill-based discovery:** Filter candidates by verified tech stacks, project types, and contribution depth (12+ filterable skills).
 - **Faculty-verified work:** Every contribution is reviewed and endorsed (100% verified profiles).
@@ -49,10 +49,10 @@ Skip resume screening. Discover candidates by verified skills, faculty-endorsed 
 
 ## 4. How Phazeit Works ("From scope to offer letter")
 
-1. **01 — Create project phases:** Faculty or team leads scope projects into ordered phases with clear deliverables and ownership.
-2. **02 — Track student contributions:** Every commit, task, review, and discussion is logged against the right contributor automatically.
-3. **03 — Faculty review & evaluate:** Continuous, rubric-based feedback at every phase rather than a single high-stakes demo day.
-4. **04 — Recruiters discover talent:** Verified profiles surface to recruiters by skill, depth, and ownership straight from the source.
+1. **01 - Create project phases:** Faculty or team leads scope projects into ordered phases with clear deliverables and ownership.
+2. **02 - Track student contributions:** Every commit, task, review, and discussion is logged against the right contributor automatically.
+3. **03 - Faculty review & evaluate:** Continuous, rubric-based feedback at every phase rather than a single high-stakes demo day.
+4. **04 - Recruiters discover talent:** Verified profiles surface to recruiters by skill, depth, and ownership straight from the source.
 
 ## 5. Comparison vs Legacy Tools
 
@@ -66,7 +66,7 @@ Skip resume screening. Discover candidates by verified skills, faculty-endorsed 
 
 ## 6. Mission, Vision & Target Audience
 
-- **Mission:** Make real work visible. Student evaluation should be a documented journey of contributions, feedback, and growth—not a one-shot demo day.
+- **Mission:** Make real work visible. Student evaluation should be a documented journey of contributions, feedback, and growth-not a one-shot demo day.
 - **Vision:** A world where verified portfolios speak louder than grades, letting every college student enter industry with a proven record of real capabilities.
 - **Who It's For:** Engineering colleges (CSE, ECE, and multi-department labs/capstones), college faculty, placement cells, EdTech platforms, students, and progressive recruiters hiring on verified project output.
 

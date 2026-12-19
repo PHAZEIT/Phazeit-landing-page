@@ -17,7 +17,7 @@ Phazeit is launching in 2026 to solve a core disconnect in academic engineering:
   - Class analytics surfacing effort distribution and student engagement data.
 - **For Recruiters (Hire from real work.):**
   - Skill-based candidate discovery with 12+ filterable skills, project types, and contribution depth.
-  - 100% faculty-verified student work—real engineering output instead of puffed-up resumes.
+  - 100% faculty-verified student work-real engineering output instead of puffed-up resumes.
   - 1-click direct outreach to shortlist, compare, and contact candidates directly from Phazeit.
 
 ## How Phazeit Works (From Scope to Offer Letter)
