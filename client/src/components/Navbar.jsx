@@ -22,12 +22,12 @@ const Navbar = () => {
         </a>
 
         {/* Nav links */}
-        <div className="hidden md:flex items-center gap-7 text-sm font-sans text-gray-500">
-          {['Features', 'Why Us', 'How it works', 'About', 'FAQ'].map((item) => (
+        <div className="hidden md:flex items-center md:gap-4 lg:gap-7 text-sm font-sans text-gray-500">
+          {['Our Products', 'Features', 'Why Us', 'How it works', 'About', 'FAQ'].map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase().replace(/\s+/g, '-')}`}
-              className="hover:text-white transition-colors duration-200"
+              className="hover:text-white transition-colors duration-200 whitespace-nowrap"
             >
               {item}
             </a>
@@ -67,7 +67,7 @@ const Navbar = () => {
         }`}
       >
         <div className="px-6 py-6 flex flex-col gap-5 text-sm font-sans text-gray-400">
-          {['Features', 'Why Us', 'How it works', 'About', 'FAQ'].map((item) => (
+          {['Our Products', 'Features', 'Why Us', 'How it works', 'About', 'FAQ'].map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase().replace(/\s+/g, '-')}`}

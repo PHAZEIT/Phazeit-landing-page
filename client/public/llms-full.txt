@@ -11,6 +11,18 @@ Phazeit is the placement-driven project management and contribution-tracking pla
 - **Launch Status:** Coming Soon 2026 (Waitlist Open)
 - **Waitlist:** https://docs.google.com/forms/d/e/1FAIpQLScptysKIsyNVYpdWUc88E_l9yFVahO4GuITx2defaJscXC11w/viewform
 
+## 0. Our Products
+
+Phazeit also builds and operates two live flagship products:
+
+### 1. Nexoraforms — The next generation of forms for every idea
+- **Live URL:** https://forms.phazeit.com/
+- **Summary:** Build responsive, dynamic forms visually. Embed them inside your application using our isolated npm package with absolute style isolation. No setup overhead, completely secure.
+
+### 2. Elanly — Every Team Works Independently. Work Flows Automatically.
+- **Live URL:** https://elanly.phazeit.com/
+- **Summary:** Elanly is the all-in-one project management platform replacing rigid Jira and Zoho tiers. Unify multi-client workspaces, independent department boards, automated cross-team hand-offs, evidence-first return loops, real-time WebSocket chat, and bottleneck analytics.
+
 ## 1. Problems Phazeit Solves
 
 Traditional academic project evaluation is broken across four recurring gaps:

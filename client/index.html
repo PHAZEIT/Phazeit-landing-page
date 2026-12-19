@@ -8,9 +8,9 @@
   <!-- Primary SEO Meta Tags -->
   <title>Phazeit - College Project Management &amp; Contribution Tracking Platform</title>
   <meta name="description"
-    content="Phazeit is the placement-driven project management and contribution-tracking platform built for colleges. Track every student contribution, run fair continuous faculty evaluations, and help recruiters discover verified engineering talent." />
+    content="Phazeit is the placement-driven project management and contribution-tracking platform built for colleges, and home to Nexoraforms (visual dynamic form builder) and Elanly (all-in-one team project management platform)." />
   <meta name="keywords"
-    content="Phazeit, PhazeIt, college project management platform, student contribution tracking, placement-driven project management, academic project management software, engineering college capstone tracker, mini project management for colleges, faculty evaluation platform, continuous student evaluation, per-student evaluation rubrics, individual contribution log, group project accountability tool, student skill-graph profile, verified student portfolio, recruiter talent discovery platform, hire from real college projects, faculty-verified student work, campus placement cell software, outcome-based education project tracker, engineering capstone evaluation software, CSE ECE college project tracker, phase-based project workflow, class effort analytics for faculty, skill-based candidate discovery, direct recruiter outreach platform, EdTech project tracking platform, final year project management tool, India college project management SaaS, verified engineering talent hiring" />
+    content="Phazeit, PhazeIt, Phazeit products, Nexoraforms, Elanly, forms.phazeit.com, elanly.phazeit.com, visual form builder npm package, dynamic forms builder, isolated style form embed, Jira Zoho alternative, multi-client project management platform, automated cross-team hand-offs, bottleneck analytics, college project management platform, student contribution tracking, placement-driven project management, academic project management software, engineering college capstone tracker, mini project management for colleges, faculty evaluation platform, continuous student evaluation, per-student evaluation rubrics, individual contribution log, group project accountability tool, student skill-graph profile, verified student portfolio, recruiter talent discovery platform, hire from real college projects, faculty-verified student work, campus placement cell software, outcome-based education project tracker, engineering capstone evaluation software, CSE ECE college project tracker, phase-based project workflow, class effort analytics for faculty, skill-based candidate discovery, direct recruiter outreach platform, EdTech project tracking platform, final year project management tool, India college project management SaaS, verified engineering talent hiring" />
   <meta name="author" content="Phazeit" />
   <meta name="creator" content="Phazeit" />
   <meta name="publisher" content="Phazeit" />
@@ -47,7 +47,7 @@
   <meta property="og:url" content="https://phazeit.com/" />
   <meta property="og:title" content="Phazeit - Track. Contribute. Get Recognized." />
   <meta property="og:description"
-    content="The placement-driven project management and contribution-tracking platform built for colleges. Students build verified portfolios, faculty evaluate fairly, and recruiters hire from real work." />
+    content="The placement-driven project management platform built for colleges. Explore Phazeit products: Nexoraforms (visual dynamic forms) and Elanly (all-in-one team project management)." />
   <meta property="og:image" content="https://phazeit.com/Phazeit_logo.png" />
   <meta property="og:image:alt" content="Phazeit - College Project Management &amp; Contribution Tracking Platform" />
 
@@ -55,7 +55,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Phazeit - Track. Contribute. Get Recognized." />
   <meta name="twitter:description"
-    content="Placement-driven project management for colleges. Per-student contribution timelines, continuous faculty rubrics, and faculty-verified recruiter talent discovery." />
+    content="Placement-driven project management for colleges, plus flagship Phazeit products: Nexoraforms and Elanly." />
   <meta name="twitter:image" content="https://phazeit.com/Phazeit_logo.png" />
   <meta name="twitter:image:alt" content="Phazeit Logo" />
 
@@ -102,8 +102,12 @@
               "Campus Placement Talent Discovery",
               "Verified Student Portfolios",
               "Engineering Capstone Evaluation",
-              "Outcome-Based Education"
-            ]
+              "Outcome-Based Education",
+              "Visual Form Builders",
+              "Team Project Management Software",
+              "Automated Workflow Hand-offs"
+            ],
+            "hasOfferCatalog": { "@id": "https://phazeit.com/#product-catalog" }
           },
           {
             "@type": "WebSite",
@@ -111,8 +115,139 @@
             "name": "Phazeit",
             "url": "https://phazeit.com",
             "inLanguage": "en",
-            "description": "Phazeit - College project management, student contribution tracking, and verified recruiter discovery.",
-            "publisher": { "@id": "https://phazeit.com/#organization" }
+            "description": "Phazeit - College project management, student contribution tracking, verified recruiter discovery, and products including Nexoraforms and Elanly.",
+            "publisher": { "@id": "https://phazeit.com/#organization" },
+            "hasPart": [
+              { "@id": "https://phazeit.com/#nexoraforms" },
+              { "@id": "https://phazeit.com/#elanly" }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "@id": "https://phazeit.com/#product-catalog",
+            "name": "Phazeit Products",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": { "@id": "https://phazeit.com/#nexoraforms" }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": { "@id": "https://phazeit.com/#elanly" }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://phazeit.com/#products",
+            "name": "Our Products - Phazeit",
+            "itemListOrder": "https://schema.org/ItemListOrderAscending",
+            "numberOfItems": 2,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Nexoraforms",
+                "url": "https://forms.phazeit.com/",
+                "item": { "@id": "https://phazeit.com/#nexoraforms" }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Elanly",
+                "url": "https://elanly.phazeit.com/",
+                "item": { "@id": "https://phazeit.com/#elanly" }
+              }
+            ]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://phazeit.com/#nexoraforms",
+            "name": "Nexoraforms",
+            "alternateName": "Nexoraforms - The next generation of forms for every idea",
+            "url": "https://forms.phazeit.com/",
+            "applicationCategory": "DeveloperApplication",
+            "applicationSubCategory": "Visual Dynamic Form Builder",
+            "operatingSystem": "Web",
+            "description": "Build responsive, dynamic forms visually. Embed them inside your application using our isolated npm package with absolute style isolation. No setup overhead, completely secure.",
+            "brand": { "@id": "https://phazeit.com/#organization" },
+            "creator": { "@id": "https://phazeit.com/#organization" },
+            "provider": { "@id": "https://phazeit.com/#organization" },
+            "publisher": { "@id": "https://phazeit.com/#organization" },
+            "isPartOf": { "@id": "https://phazeit.com/#website" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://phazeit.com/#elanly",
+            "name": "Elanly",
+            "alternateName": "Elanly - Every Team Works Independently. Work Flows Automatically.",
+            "url": "https://elanly.phazeit.com/",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "All-in-One Project Management Platform",
+            "operatingSystem": "Web",
+            "description": "Elanly is the all-in-one project management platform replacing rigid Jira and Zoho tiers. Unify multi-client workspaces, independent department boards, automated cross-team hand-offs, evidence-first return loops, real-time WebSocket chat, and bottleneck analytics.",
+            "brand": { "@id": "https://phazeit.com/#organization" },
+            "creator": { "@id": "https://phazeit.com/#organization" },
+            "provider": { "@id": "https://phazeit.com/#organization" },
+            "publisher": { "@id": "https://phazeit.com/#organization" },
+            "isPartOf": { "@id": "https://phazeit.com/#website" }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://phazeit.com/#site-navigation",
+            "name": "Phazeit Site Navigation",
+            "itemListElement": [
+              {
+                "@type": "SiteNavigationElement",
+                "position": 1,
+                "name": "Our Products",
+                "url": "https://phazeit.com/#our-products"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 2,
+                "name": "Nexoraforms",
+                "description": "The next generation of forms for every idea",
+                "url": "https://forms.phazeit.com/"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 3,
+                "name": "Elanly",
+                "description": "Every Team Works Independently. Work Flows Automatically.",
+                "url": "https://elanly.phazeit.com/"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 4,
+                "name": "Features",
+                "url": "https://phazeit.com/#features"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 5,
+                "name": "Why Us",
+                "url": "https://phazeit.com/#why-us"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 6,
+                "name": "How it works",
+                "url": "https://phazeit.com/#how-it-works"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 7,
+                "name": "About",
+                "url": "https://phazeit.com/#about"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 8,
+                "name": "FAQ",
+                "url": "https://phazeit.com/#faq"
+              }
+            ]
           },
           {
             "@type": "WebPage",
@@ -270,6 +405,17 @@
         work, faculty evaluate fairly across every phase, and recruiters discover verified
         engineering talent.
       </p>
+      <h2>Our Products</h2>
+      <ol>
+        <li>
+          <h3><a href="https://forms.phazeit.com/">Nexoraforms</a> — The next generation of forms for every idea</h3>
+          <p>Build responsive, dynamic forms visually. Embed them inside your application using our isolated npm package with absolute style isolation. No setup overhead, completely secure.</p>
+        </li>
+        <li>
+          <h3><a href="https://elanly.phazeit.com/">Elanly</a> — Every Team Works Independently. Work Flows Automatically.</h3>
+          <p>Elanly is the all-in-one project management platform replacing rigid Jira and Zoho tiers. Unify multi-client workspaces, independent department boards, automated cross-team hand-offs, evidence-first return loops, real-time WebSocket chat, and bottleneck analytics.</p>
+        </li>
+      </ol>
       <h2>For Students, Faculty &amp; Recruiters</h2>
       <ul>
         <li><strong>For Students:</strong> Phase-based projects, per-person contribution timeline, auto-generated

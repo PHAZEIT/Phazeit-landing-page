@@ -80,7 +80,10 @@ const Footer = () => {
 
           {/* Links */}
           {[
-            { title: "Product", links: [
+            { title: "Products", links: [
+              { href: "#our-products", text: "Our Products" },
+              { href: "https://forms.phazeit.com/", text: "Nexoraforms", sameBrandSubdomain: true },
+              { href: "https://elanly.phazeit.com/", text: "Elanly", sameBrandSubdomain: true },
               { href: "#features", text: "Features" },
               { href: "#why-us", text: "Why Us" },
               { href: "#how-it-works", text: "How it works" },
@@ -105,7 +108,13 @@ const Footer = () => {
                       href={link.href}
                       aria-label={link.ariaLabel}
                       target={link.href.startsWith('http') ? '_blank' : undefined}
-                      rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                      rel={
+                        link.href.startsWith('http')
+                          ? link.sameBrandSubdomain
+                            ? 'noopener'
+                            : 'noopener noreferrer'
+                          : undefined
+                      }
                       className="text-gray-500 hover:text-white text-sm font-sans transition-colors duration-200 inline-flex items-center gap-1.5"
                     >
                       {link.icon && link.icon}
