@@ -12,22 +12,22 @@ const Navbar = () => {
   }, []);
 
   return (
-    <nav className={`fixed w-full z-50 top-0 transition-all duration-500 ${scrolled ? 'bg-black/20 backdrop-blur-xl border-b border-white/[0.06]' : 'bg-transparent'}`}>
+    <nav aria-label="Primary navigation" className={`fixed w-full z-50 top-0 transition-all duration-500 ${scrolled ? 'bg-black/20 backdrop-blur-xl border-b border-white/[0.06]' : 'bg-transparent'}`}>
       <div className="max-w-7xl mx-auto px-6 h-18 flex items-center justify-between">
 
         {/* Logo */}
-        <a href="#" className="flex items-center gap-3 group">
+        <a href="#top" aria-label="Phazeit Home" className="flex items-center gap-3 group">
           <img src="/Phazeit_logo.png" alt="Phazeit Logo" className="w-8 h-8 object-contain transition-transform group-hover:scale-105" />
           <img src="/PHAZEIT.png" alt="Phazeit" className="h-[12px] object-contain opacity-90 transition-opacity group-hover:opacity-100" />
         </a>
 
         {/* Nav links */}
-        <div className="hidden md:flex items-center gap-7 text-sm font-sans text-gray-500">
-          {['Features', 'Why Us', 'How it works', 'About'].map((item) => (
+        <div className="hidden md:flex items-center md:gap-4 lg:gap-7 text-sm font-sans text-gray-500">
+          {['Our Products', 'Features', 'Why Us', 'How it works', 'About', 'FAQ'].map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase().replace(/\s+/g, '-')}`}
-              className="hover:text-white transition-colors duration-200"
+              className="hover:text-white transition-colors duration-200 whitespace-nowrap"
             >
               {item}
             </a>
@@ -53,6 +53,7 @@ const Navbar = () => {
             onClick={() => setIsOpen(!isOpen)}
             className="md:hidden text-gray-400 hover:text-white transition-colors cursor-pointer p-1"
             aria-label="Toggle menu"
+            aria-expanded={isOpen}
           >
             {isOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
@@ -66,7 +67,7 @@ const Navbar = () => {
         }`}
       >
         <div className="px-6 py-6 flex flex-col gap-5 text-sm font-sans text-gray-400">
-          {['Features', 'Why Us', 'How it works', 'About'].map((item) => (
+          {['Our Products', 'Features', 'Why Us', 'How it works', 'About', 'FAQ'].map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase().replace(/\s+/g, '-')}`}

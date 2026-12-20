@@ -2,6 +2,7 @@
 import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import OurProducts from './components/OurProducts';
 import DashboardPreview from './components/DashboardPreview';
 import ProblemSolution from './components/ProblemSolution';
 import Features from './components/Features';
@@ -12,6 +13,7 @@ import Testimonials from './components/Testimonials';
 import Pricing from './components/Pricing';
 import Footer from './components/Footer';
 import About from './components/About';
+import FAQ from './components/FAQ';
 
 function App() {
   return (
@@ -20,6 +22,11 @@ function App() {
       
       <main>
         <Hero />
+        <OurProducts />
+        
+        {/* Subtle separator */}
+        <div className="max-w-7xl mx-auto h-px bg-gradient-to-r from-transparent via-white/10 to-transparent my-12"></div>
+        
         {/* <DashboardPreview /> */}
         <ProblemSolution />
         
@@ -35,6 +42,9 @@ function App() {
         
         <div className="max-w-7xl mx-auto h-px bg-gradient-to-r from-transparent via-white/10 to-transparent my-12"></div>
         <About />
+
+        <div className="max-w-7xl mx-auto h-px bg-gradient-to-r from-transparent via-white/10 to-transparent my-12"></div>
+        <FAQ />
         
         {/* <ImpactAndUseCases /> */}
         {/* <Testimonials /> */}

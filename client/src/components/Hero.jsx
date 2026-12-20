@@ -5,6 +5,8 @@ import PixelBlast from './PixelBlast';
 const Hero = () => {
   return (
     <section
+      id="top"
+      aria-label="Phazeit overview"
       className="relative min-h-screen overflow-hidden flex flex-col items-center justify-center text-center px-6"
     >
       <div className="absolute inset-0 opacity-20 z-0">

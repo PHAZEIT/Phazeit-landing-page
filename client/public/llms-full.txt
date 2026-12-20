@@ -1,0 +1,111 @@
+# Phazeit - Complete Reference (llms-full.txt)
+
+> Track. Contribute. Get Recognized.
+
+Phazeit is the placement-driven project management and contribution-tracking platform built for colleges. One unified system where students build verified portfolios from real work, faculty evaluate individual contributions fairly across the full project lifecycle, and recruiters discover faculty-verified engineering talent without relying on generic resumes or GPA cutoffs.
+
+- **Website:** https://phazeit.com
+- **Summary Manifest:** https://phazeit.com/llms.txt
+- **Sitemap:** https://phazeit.com/sitemap.xml
+- **Crawler Policy:** https://phazeit.com/robots.txt
+- **Launch Status:** Coming Soon 2026 (Waitlist Open)
+- **Waitlist:** https://docs.google.com/forms/d/e/1FAIpQLScptysKIsyNVYpdWUc88E_l9yFVahO4GuITx2defaJscXC11w/viewform
+
+## 0. Our Products
+
+Phazeit also builds and operates two live flagship products:
+
+### 1. Nexoraforms — The next generation of forms for every idea
+- **Live URL:** https://forms.phazeit.com/
+- **Summary:** Build responsive, dynamic forms visually. Embed them inside your application using our isolated npm package with absolute style isolation. No setup overhead, completely secure.
+
+### 2. Elanly — Every Team Works Independently. Work Flows Automatically.
+- **Live URL:** https://elanly.phazeit.com/
+- **Summary:** Elanly is the all-in-one project management platform replacing rigid Jira and Zoho tiers. Unify multi-client workspaces, independent department boards, automated cross-team hand-offs, evidence-first return loops, real-time WebSocket chat, and bottleneck analytics.
+
+## 1. Problems Phazeit Solves
+
+Traditional academic project evaluation is broken across four recurring gaps:
+1. **No real contribution tracking:** Group projects mask individual effort, leaving hard-working builders invisible.
+2. **Scattered tools everywhere:** GitHub, Sheets, WhatsApp, and email split project context across 7 different places.
+3. **Unfair, one-shot evaluation:** Final 15-minute demo reviews ignore the journey, iterations, and actual learning.
+4. **Zero recruiter visibility:** Real, shipped college engineering work rarely reaches hiring teams.
+
+## 2. The Phazeit Solution
+
+1. **Centralized project hub:** Phases, files, milestones, and team members live in one source of truth.
+2. **Per-person contribution log:** Every commit, task, review, and update is tied to the right student automatically.
+3. **Continuous evaluation:** Faculty review work across the full timeline instead of just demo day.
+4. **Native placement integration:** Verified profiles flow straight to recruiters-no manual exports or static PDFs.
+
+## 3. Platform Capabilities by Role
+
+### For Students - Build. Ship. Get hired.
+Every line of code, design decision, and review is captured and tied to a student's profile, creating a verified portfolio stronger than a traditional resume.
+- **Phase-based projects:** Structured milestones with clear deliverables.
+- **Contribution timeline:** Every commit, task, and review logged.
+- **Skill-graph profile:** Auto-generated from real shipped work.
+- **Recruiter discovery:** Opt in to be discovered by hiring teams.
+
+### For Faculty - Evaluate fairly.
+Stop grading from memory. See exact individual contributions, review at every phase, and generate fair assessments backed by data.
+- **Continuous review:** Evaluate across the full project timeline.
+- **Per-student rubrics:** Individual scoring instead of opaque group grades.
+- **Class analytics:** Effort distribution and student engagement insights.
+
+### For Recruiters - Hire from real work.
+Skip resume screening. Discover candidates by verified skills, faculty-endorsed contributions, and real project depth.
+- **Skill-based discovery:** Filter candidates by verified tech stacks, project types, and contribution depth (12+ filterable skills).
+- **Faculty-verified work:** Every contribution is reviewed and endorsed (100% verified profiles).
+- **Direct outreach:** Shortlist, compare, and reach out to students directly in 1 click.
+
+## 4. How Phazeit Works ("From scope to offer letter")
+
+1. **01 - Create project phases:** Faculty or team leads scope projects into ordered phases with clear deliverables and ownership.
+2. **02 - Track student contributions:** Every commit, task, review, and discussion is logged against the right contributor automatically.
+3. **03 - Faculty review & evaluate:** Continuous, rubric-based feedback at every phase rather than a single high-stakes demo day.
+4. **04 - Recruiters discover talent:** Verified profiles surface to recruiters by skill, depth, and ownership straight from the source.
+
+## 5. Comparison vs Legacy Tools
+
+| Capability | Legacy Tools | Phazeit |
+| :--- | :--- | :--- |
+| Evaluation model | One-shot demo day | Continuous, contribution-based |
+| Individual effort tracking | Mostly invisible | Per-student timeline |
+| Tools required | Sheets, email, chat | One unified workspace |
+| Recruiter visibility | Resumes & PDFs | Verified live profiles |
+| Analytics | None | Multi-dimensional insights |
+
+## 6. Mission, Vision & Target Audience
+
+- **Mission:** Make real work visible. Student evaluation should be a documented journey of contributions, feedback, and growth-not a one-shot demo day.
+- **Vision:** A world where verified portfolios speak louder than grades, letting every college student enter industry with a proven record of real capabilities.
+- **Who It's For:** Engineering colleges (CSE, ECE, and multi-department labs/capstones), college faculty, placement cells, EdTech platforms, students, and progressive recruiters hiring on verified project output.
+
+## 7. Frequently Asked Questions
+
+**Q: What is Phazeit?**
+A: Phazeit is a placement-driven project management and contribution-tracking platform built specifically for colleges. It brings students, faculty, placement cells, and recruiters into one workspace where real project contributions are logged continuously, evaluated fairly, and showcased as verified talent profiles.
+
+**Q: How does Phazeit solve unfair group project grading?**
+A: Instead of evaluating an entire team on a single 15-minute final demo day, Phazeit records every task, commit, review, and update against the individual student across structured project phases. Faculty grade with per-student rubrics and class effort analytics backed by real timeline data.
+
+**Q: How do students benefit from Phazeit?**
+A: Students organize capstone, mini-project, and lab work into clear phases, build a verified contribution timeline tied directly to their profile, generate an automatic skill-graph from shipped work, and opt in to be discovered by recruiters hiring from real engineering output.
+
+**Q: How do recruiters use Phazeit to hire freshers?**
+A: Recruiters move beyond generic resumes and GPA filters by searching candidates across 12+ filterable skills, inspecting 100% faculty-verified contribution histories and project depth, shortlisting talent, and initiating 1-click direct outreach from the platform.
+
+**Q: Who is Phazeit built for?**
+A: Phazeit is built for engineering colleges (from CSE to ECE and other departments), college faculty, placement cells, students working on capstone, mini-project, or lab deliverables, EdTech programs, and recruiters seeking verified campus talent.
+
+**Q: When does Phazeit launch and how can colleges get early access?**
+A: Phazeit is launching in 2026. Students, faculty, colleges, and recruiters can join the waitlist today with no credit card required to receive early access updates, pilot invitations, and founding-college rates.
+
+## 8. Official Contacts & Links
+
+- **Email:** phazeit.official@gmail.com
+- **LinkedIn:** https://www.linkedin.com/company/phazeit-bb75a33bb/
+- **Website:** https://phazeit.com
+- **Waitlist Form:** https://docs.google.com/forms/d/e/1FAIpQLScptysKIsyNVYpdWUc88E_l9yFVahO4GuITx2defaJscXC11w/viewform
+- **Security Contact:** https://phazeit.com/.well-known/security.txt

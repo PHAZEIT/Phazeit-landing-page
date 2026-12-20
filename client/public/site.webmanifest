@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "Phazeit - College Project Management & Contribution Tracking",
+  "short_name": "Phazeit",
+  "description": "The placement-driven project management and contribution-tracking platform built for colleges, faculty, students, and recruiters.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en",
+  "background_color": "#000000",
+  "theme_color": "#9333ea",
+  "categories": ["education", "productivity", "business"],
+  "icons": [
+    {
+      "src": "/Phazeit_logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
